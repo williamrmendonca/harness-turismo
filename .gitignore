@@ -1,0 +1,16 @@
+# Segredos e credenciais (nunca versionar)
+.env
+credentials.json
+token.json
+
+# macOS
+.DS_Store
+
+# Arquivos intermediários (sempre regeneráveis)
+.tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
